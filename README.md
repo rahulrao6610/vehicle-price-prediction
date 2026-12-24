@@ -1,5 +1,7 @@
 # Vehicle price lab
 
+**[Open the live vehicle price estimator](https://rahul-vehicle-price.streamlit.app/)**
+
 An interactive Streamlit regression demo. Edit vehicle specifications to see a live estimate, export a prediction as CSV and explore model performance. The dashboard uses the original dataset's measurement and price units. Currency is unspecified.
 
 ## Run locally on Windows
